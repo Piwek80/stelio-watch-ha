@@ -43,6 +43,14 @@ class StelioLocationMode(StelioEntity, SelectEntity):
     def current_option(self) -> str | None:
         return VALUE_TO_LABEL.get(str(self._dev.get("loc_mode")))
 
+    @property
+    def extra_state_attributes(self):
+        # Diagnostyka: surowa wartość 'time' zwrócona przez API i co wysyłamy.
+        return {
+            "raw": self._dev.get("loc_mode"),
+            "value_map": MODES,
+        }
+
     async def async_select_option(self, option: str) -> None:
         value = MODES.get(option)
         if value is None:
