@@ -14,13 +14,11 @@ from homeassistant.helpers.entity_platform import AddEntitiesCallback
 from .const import DOMAIN
 from .entity import StelioEntity
 
-# etykieta (widoczna w HA) -> wartość API ('time')
-# POTWIERDZONE na żywo: "0" = Manualnie (zegarek na manualu zwraca "0").
-# Kolejność 9 min vs godzina do weryfikacji — jeśli przełączenie w HA ustawi
-# w aplikacji odwrotną opcję, zamień wartości "1" i "2" miejscami.
+# etykieta (widoczna w HA) -> wartość API ('time') = liczba minut jako string.
+# POTWIERDZONE na żywo: Manual="0". 9 minut="9", godzina="60" (wartość = minuty).
 MODES: dict[str, str] = {
-    "Co 9 minut": "1",
-    "Co godzinę": "2",
+    "Co 9 minut": "9",
+    "Co godzinę": "60",
     "Manualnie": "0",
 }
 VALUE_TO_LABEL = {v: k for k, v in MODES.items()}

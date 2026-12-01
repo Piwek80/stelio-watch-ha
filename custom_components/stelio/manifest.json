@@ -1,7 +1,7 @@
 {
   "domain": "stelio",
   "name": "Stelio Junior Watch",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "documentation": "https://github.com/Piwek80/stelio-watch-ha",
   "issue_tracker": "https://github.com/Piwek80/stelio-watch-ha/issues",
   "dependencies": [],
