@@ -1,0 +1,111 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Stelio Junior Watch",
+        "description": "Zaloguj się tym samym kontem co w aplikacji Stelio Tracker.",
+        "data": {
+          "username": "Login (e-mail lub telefon)",
+          "password": "Hasło",
+          "login_type": "Typ logowania",
+          "country": "Kod kraju (tylko dla telefonu, np. 48)",
+          "host": "Serwer"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Błędny login lub hasło.",
+      "cannot_connect": "Nie można połączyć się z serwerem Stelio.",
+      "too_busy": "Serwer Stelio chwilowo odrzuca logowania (limit). Odczekaj 1–2 minuty i spróbuj ponownie."
+    },
+    "abort": {
+      "already_configured": "To konto jest już skonfigurowane."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Ustawienia odpytywania",
+        "description": "Lokalizacja (z wymuszeniem GPS) ma własny rytm. W nocy wszystko zwalnia do raz na godzinę.",
+        "data": {
+          "health_interval": "Tętno/SpO2/bateria/kroki — co ile sekund (dzień)",
+          "location_interval": "Lokalizacja — co ile sekund",
+          "force_gps": "Wymuszaj GPS przy auto-odczycie lokalizacji",
+          "gps_wait": "Czas oczekiwania na fix GPS (sekundy)",
+          "night_start": "Początek nocy (HH:MM)",
+          "night_end": "Koniec nocy (HH:MM)",
+          "skip_gps_on_wifi": "Nie wymuszaj GPS gdy zegarek jest na WiFi",
+          "no_gps_wifi_macs": "(opcjonalnie) MAC-i routera bez GPS, po przecinku — puste = każde WiFi",
+          "no_gps_zones": "Dodatkowe ręczne strefy: lat,lng,promień_m — po średniku (opcjonalnie)",
+          "no_gps_zone_entities": "Strefy z HA, w których nie wymuszać GPS"
+        }
+      }
+    }
+  },
+  "entity": {
+    "device_tracker": {
+      "location": {
+        "name": "Lokalizacja"
+      }
+    },
+    "sensor": {
+      "battery": {
+        "name": "Bateria"
+      },
+      "heart_rate": {
+        "name": "Tętno"
+      },
+      "blood_oxygen": {
+        "name": "Saturacja (SpO2)"
+      },
+      "steps": {
+        "name": "Kroki"
+      },
+      "distance": {
+        "name": "Dystans"
+      },
+      "calories": {
+        "name": "Kalorie"
+      }
+    },
+    "binary_sensor": {
+      "sos": {
+        "name": "SOS"
+      }
+    },
+    "button": {
+      "locate": {
+        "name": "Odśwież lokalizację"
+      }
+    },
+    "switch": {
+      "tile_weather": {
+        "name": "Kafelek: Pogoda"
+      },
+      "tile_game": {
+        "name": "Kafelek: Gry"
+      },
+      "tile_ai": {
+        "name": "Kafelek: AI"
+      },
+      "class_mode": "Tryb lekcyjny",
+      "ntf_sos": "Powiadomienie: SOS",
+      "ntf_fence": "Powiadomienie: Strefa",
+      "ntf_arrive_home": "Powiadomienie: Dotarł do domu",
+      "ntf_location": "Powiadomienie: Lokalizacja",
+      "ntf_step": "Powiadomienie: Kroki",
+      "ntf_add_friend": "Powiadomienie: Dodanie znajomego",
+      "ntf_upload_photo": "Powiadomienie: Nowe zdjęcie",
+      "ntf_phone_log": "Powiadomienie: Bilingi",
+      "ntf_cost": "Powiadomienie: Saldo",
+      "ntf_upgrade": "Powiadomienie: Aktualizacja",
+      "ntf_phone_voice": "Dźwięk powiadomień w telefonie",
+      "ntf_phone_vibration": "Wibracja powiadomień w telefonie"
+    },
+    "select": {
+      "loc_mode": {
+        "name": "Tryb lokalizacji"
+      }
+    }
+  }
+}

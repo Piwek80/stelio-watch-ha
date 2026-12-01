@@ -1,0 +1,12 @@
+{
+  "domain": "stelio",
+  "name": "Stelio Junior Watch",
+  "version": "0.2.0",
+  "documentation": "https://github.com/Piwek80/stelio-watch-ha",
+  "issue_tracker": "https://github.com/Piwek80/stelio-watch-ha/issues",
+  "dependencies": [],
+  "codeowners": ["@Piwek80"],
+  "requirements": ["pycryptodome>=3.20"],
+  "iot_class": "cloud_polling",
+  "config_flow": true
+}

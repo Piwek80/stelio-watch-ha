@@ -1,0 +1,111 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Stelio Junior Watch",
+        "description": "Sign in with the same account you use in the Stelio Tracker app.",
+        "data": {
+          "username": "Login (email or phone)",
+          "password": "Password",
+          "login_type": "Login type",
+          "country": "Country code (phone only, e.g. 48)",
+          "host": "Server"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Wrong login or password.",
+      "cannot_connect": "Cannot connect to the Stelio server.",
+      "too_busy": "Stelio server is temporarily rate-limiting logins. Wait 1–2 minutes and try again."
+    },
+    "abort": {
+      "already_configured": "This account is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Polling settings",
+        "description": "Location (with forced GPS) has its own cadence. At night everything slows to once per hour.",
+        "data": {
+          "health_interval": "Heart rate/SpO2/battery/steps — every N seconds (day)",
+          "location_interval": "Location — every N seconds",
+          "force_gps": "Force GPS on automatic location reads",
+          "gps_wait": "Wait for GPS fix (seconds)",
+          "night_start": "Night start (HH:MM)",
+          "night_end": "Night end (HH:MM)",
+          "skip_gps_on_wifi": "Don't force GPS when the watch is on WiFi",
+          "no_gps_wifi_macs": "(optional) router MACs to skip GPS, comma-separated — empty = any WiFi",
+          "no_gps_zones": "Extra manual zones: lat,lng,radius_m — semicolon-separated (optional)",
+          "no_gps_zone_entities": "HA zones where GPS should not be forced"
+        }
+      }
+    }
+  },
+  "entity": {
+    "device_tracker": {
+      "location": {
+        "name": "Location"
+      }
+    },
+    "sensor": {
+      "battery": {
+        "name": "Battery"
+      },
+      "heart_rate": {
+        "name": "Heart rate"
+      },
+      "blood_oxygen": {
+        "name": "Blood oxygen (SpO2)"
+      },
+      "steps": {
+        "name": "Steps"
+      },
+      "distance": {
+        "name": "Distance"
+      },
+      "calories": {
+        "name": "Calories"
+      }
+    },
+    "binary_sensor": {
+      "sos": {
+        "name": "SOS"
+      }
+    },
+    "button": {
+      "locate": {
+        "name": "Refresh location"
+      }
+    },
+    "switch": {
+      "tile_weather": {
+        "name": "Tile: Weather"
+      },
+      "tile_game": {
+        "name": "Tile: Games"
+      },
+      "tile_ai": {
+        "name": "Tile: AI"
+      },
+      "class_mode": "Class mode",
+      "ntf_sos": "Notify: SOS",
+      "ntf_fence": "Notify: Geofence",
+      "ntf_arrive_home": "Notify: Arrived home",
+      "ntf_location": "Notify: Location",
+      "ntf_step": "Notify: Steps",
+      "ntf_add_friend": "Notify: Friend added",
+      "ntf_upload_photo": "Notify: New photo",
+      "ntf_phone_log": "Notify: Call log",
+      "ntf_cost": "Notify: Balance",
+      "ntf_upgrade": "Notify: Update",
+      "ntf_phone_voice": "Phone notification sound",
+      "ntf_phone_vibration": "Phone notification vibration"
+    },
+    "select": {
+      "loc_mode": {
+        "name": "Location mode"
+      }
+    }
+  }
+}
